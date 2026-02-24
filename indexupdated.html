@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hiqode DevOps Platform</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+  color: white;
+  min-height: 100vh;
+}
+
+.container {
+  padding: 40px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+  background: linear-gradient(90deg,#00f2fe,#4facfe);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.subtitle {
+  opacity: 0.8;
+  margin-bottom: 40px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+  gap: 25px;
+}
+
+.card {
+  background: rgba(255,255,255,0.05);
+  border-radius: 16px;
+  padding: 25px;
+  backdrop-filter: blur(15px);
+  transition: 0.3s;
+  position: relative;
+  overflow: hidden;
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(45deg,#00f2fe,#4facfe,#00f2fe);
+  top: -50%;
+  left: -50%;
+  opacity: 0;
+  transition: 0.5s;
+}
+
+.card:hover::before {
+  opacity: 0.2;
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.02);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.tech {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.status {
+  margin-top: 10px;
+  color: #00ffae;
+}
+
+footer {
+  margin-top: 50px;
+  opacity: 0.6;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🚀 Hiqode DevOps Platform</h1>
+<p class="subtitle">Cloud • Containers • Automation • CI/CD</p>
+
+<div class="grid">
+
+<div class="card">
+<img src="assets/docker.jpeg">
+<div class="tech">🐳 Docker</div>
+<p>Build, ship and run applications anywhere.</p>
+<div class="status">● Running</div>
+</div>
+
+<div class="card">
+<img src="assets/kubernetes.jpeg">
+<div class="tech">☸ Kubernetes</div>
+<p>Orchestrate containers at production scale.</p>
+<div class="status">● Running</div>
+</div>
+
+<div class="card">
+<img src="assets/jenkins.jpeg">
+<div class="tech">⚙ Jenkins CI/CD</div>
+<p>Automated build, test & deployment pipeline.</p>
+<div class="status">● Running</div>
+</div>
+
+<div class="card">
+<img src="assets/terraform.jpeg">
+<div class="tech">🌍 Terraform</div>
+<p>Infrastructure as Code for cloud automation.</p>
+<div class="status">● Running</div>
+</div>
+
+</div>
+
+<footer>
+Built with ❤️ using Docker + Kubernetes + AWS
+</footer>
+
+</div>
+
+</body>
+</html>
